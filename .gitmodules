@@ -1,0 +1,6 @@
+[submodule "st"]
+	path = st
+	url = git@github.com:PeasfulTown/st.git
+[submodule "slstatus"]
+	path = slstatus
+	url = git@github.com:PeasfulTown/slstatus.git
